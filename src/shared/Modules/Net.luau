@@ -70,8 +70,8 @@ function Net.replicate(entity: number, component: string | number)
 			Net.getStatsUpdateRemote():FireClient(player, {
 				Coins = economy.Coins,
 				Level = economy.Level,
-				Multiplier = Global.getMultiplier(economy.Level),
-				NextUpgradeCost = Global.getUpgradeCost(economy.Level),
+				Multiplier = Config.getMultiplier(economy.Level),
+				NextUpgradeCost = Config.getUpgradeCost(economy.Level),
 				IsMaxLevel = economy.Level >= maxLevel,
 			})
 		end

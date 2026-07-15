@@ -72,6 +72,12 @@
           "CanCollide": false,
           "Duration": 0,
           "Neutral": true
+        },
+        "Decal": {
+          "$className": "Decal",
+          "$properties": {
+            "Texture": ""
+          }
         }
       }
     },

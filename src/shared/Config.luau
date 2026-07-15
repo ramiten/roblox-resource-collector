@@ -23,7 +23,6 @@ Config.DATA_STORE_RETRIES = 3
 Config.DATA_STORE_RETRY_DELAY = 1
 Config.AUTO_SAVE_INTERVAL = 60
 Config.SAVE_DEBOUNCE_SECONDS = 5
-Config.SHUTDOWN_SAVE_TIMEOUT = 8
 Config.STATS_REQUEST_COOLDOWN = 0.25
 
 function Config.getMultiplier(level: number): number

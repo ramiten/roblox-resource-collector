@@ -1,5 +1,4 @@
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
-local Config = require(ReplicatedStorage.Shared.Config)
 
 local Global = {}
 
@@ -33,14 +32,6 @@ end
 
 function Global.PlayerEntityRegistry.remove(userId: number)
 	registry[userId] = nil
-end
-
-function Global.getMultiplier(level: number): number
-	return Config.getMultiplier(level)
-end
-
-function Global.getUpgradeCost(level: number): number
-	return Config.getUpgradeCost(level)
 end
 
 return Global

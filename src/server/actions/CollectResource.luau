@@ -54,7 +54,6 @@ function CollectResource.run(resourceEntity: number, player: Player): Result
 	local persistence = world:get(playerEntity, Global.Components.PlayerPersistence)
 	if persistence then
 		persistence.Dirty = true
-		persistence.SaveRevision += 1
 		PlayerEntitiesLoader.requestSave(player)
 	end
 
