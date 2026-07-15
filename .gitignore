@@ -1,0 +1,19 @@
+# Project place file
+/FinalTZ.rbxlx
+/MiniResourceCollector.rbxlx
+
+# macOS Finder metadata
+.DS_Store
+
+# Roblox Studio lock files
+/*.rbxlx.lock
+/*.rbxl.lock
+
+sourcemap.json
+
+# Local PDF previews created during validation
+/tmp/
+
+# Input material supplied for this test task; do not publish it to GitHub.
+/roblox_scripter_test_task.pdf
+/Материал для изучения/
